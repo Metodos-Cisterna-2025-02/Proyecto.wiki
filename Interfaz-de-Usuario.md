@@ -1,0 +1,1 @@
+Esta es la logica de la Interfaz de Usuario y sus mecanicas asociadas
