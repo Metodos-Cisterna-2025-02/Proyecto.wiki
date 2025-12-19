@@ -1,4 +1,4 @@
-# Documentacion de Proyecto por Partes
+# Documentacion de Proyecto
 
 [Enunciado](https://github.com/Metodos-Cisterna-2025-02/Proyecto/blob/main/Enunciado_ProyectoV03.pdf)
 
