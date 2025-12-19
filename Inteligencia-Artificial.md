@@ -1,1 +1,0 @@
-Esta es la logica de la Inteligencia Artificial
