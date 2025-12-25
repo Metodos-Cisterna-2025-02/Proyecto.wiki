@@ -1,5 +1,2 @@
-Esta es la logica de la Interfaz de Usuario y sus mecanicas asociadas
-
-1-El usuario debe elegir entre cara(1) y sello(2) , con la funcion (rand()%2)+1 se genera al azar un numero entre 1 y 2 , si es igual al numero del usuario , se imprime parte el usuario en caso contrario se imprime parte la ia.
-2-Posterior a esto se debe elegir los 5 dispositivos a utilizar.
-3-cuando empiece el juego el usuario tendrá 3 opciones 1- moverse con wasd 2- Ocupar un dispositivo 3- Rendirse
+Primero se muestra un menú inicial , donde el usuario tiene 3 opciones , iniciar nueva partida , ver las reglas o salir del juego 
+Al iniciar la partida , se realiza un sorteo de cara y sello (con rand) para decidir quien comienza IA o Jugador , luego el jugador elige 3 dispositivos de entre los 5 disponibles y la IA elige los suyos de manera aleatoria sin repetirlos , después viene un bucle de turnos entre jugador e Ia , donde el jugador puede moverse, usar un dispositivo marcandolo como usado y después moverse o rendirse , el juego continúa hasta que alguien se rinda o se llegue a la meta.
